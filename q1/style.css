@@ -1,0 +1,389 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #070707;
+    color: #eeeeee;
+    line-height: 1.6;
+}
+
+h2 span,
+header span,
+label {
+    color: #00e5ff;
+}
+
+
+/* ================================
+   HEADER & NAVIGATION
+================================ */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 7%;
+
+    background: #090909;
+    border-bottom: 1px solid #222;
+}
+
+header h2 {
+    font-size: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #888;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero {
+    text-align: center;
+    padding: 110px 8%;
+
+    background:
+        radial-gradient(
+            circle,
+            #003d4450,
+            transparent 45%
+        );
+}
+
+.hero p:first-child {
+    color: #00e5ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin: 20px 0;
+
+    font-size: clamp(40px, 6vw, 70px);
+    line-height: 1.1;
+}
+
+.sub {
+    max-width: 600px;
+    margin: auto;
+    color: #888;
+}
+
+
+/* ================================
+   SECTIONS
+================================ */
+
+section {
+    padding: 80px 9%;
+    border-top: 1px solid #191919;
+}
+
+.dark {
+    background: #0b0b0b;
+}
+
+label {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h2 {
+    margin: 12px 0 30px;
+    font-size: 42px;
+}
+
+p {
+    color: #888;
+    font-size: 14px;
+}
+
+
+/* ================================
+   GRID & CARDS
+================================ */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    padding: 28px;
+
+    background: #0d0d0d;
+    border: 1px solid #242424;
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: #00e5ff;
+}
+
+.card > b {
+    color: #00e5ff;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+
+/* ================================
+   INTERNET DIAGRAM
+================================ */
+
+.diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    font-size: 28px;
+    color: #00e5ff;
+}
+
+.diagram small {
+    font-size: 10px;
+    color: #777;
+}
+
+
+/* ================================
+   URL SECTION
+================================ */
+
+.url {
+    margin: 25px 0;
+    padding: 22px;
+
+    background: #0b0b0b;
+    border: 1px solid #222;
+
+    font-family: monospace;
+    font-size: 18px;
+
+    overflow-x: auto;
+}
+
+.url strong {
+    color: #00e5ff;
+}
+
+.parts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.parts div {
+    padding: 20px;
+
+    background: #0d0d0d;
+    border: 1px solid #222;
+    border-radius: 10px;
+
+    color: #aaa;
+}
+
+.parts b {
+    color: #00e5ff;
+}
+
+
+/* ================================
+   DNS DIAGRAM
+================================ */
+
+.dns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: #0d0d0d;
+    border: 1px solid #222;
+    border-radius: 10px;
+
+    color: #00e5ff;
+}
+
+
+/* ================================
+   BROWSER & SERVER
+================================ */
+
+.browser {
+    display: grid;
+    grid-template-columns: 1fr 150px 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.request {
+    text-align: center;
+
+    color: #00e5ff;
+    font: 11px monospace;
+}
+
+.request hr {
+    margin: 12px 0;
+    border: 0;
+    border-top: 1px solid #164952;
+}
+
+
+/* ================================
+   WEBSITE WORKING FLOW
+================================ */
+
+.flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+    flex-wrap: wrap;
+
+    margin: 25px 0;
+}
+
+.flow b {
+    padding: 12px 18px;
+
+    background: #101010;
+    border: 1px solid #222;
+    border-radius: 7px;
+
+    color: #00e5ff;
+    font-size: 12px;
+}
+
+
+/* ================================
+   COMPARISON TABLE
+================================ */
+
+table {
+    width: 100%;
+    margin-top: 30px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #222;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    color: #00e5ff;
+    background: #111;
+}
+
+td {
+    color: #888;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    padding: 40px;
+
+    text-align: center;
+
+    border-top: 1px solid #222;
+
+    color: #555;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 800px) {
+
+    nav {
+        display: none;
+    }
+
+    .grid,
+    .browser {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .parts {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}

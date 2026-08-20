@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Grade Calculator</title>
+
+    <link rel="stylesheet" href="style4.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GRADE<span>PRO</span></div>
+    <p>Student Performance Calculator</p>
+</header>
+
+
+<main>
+
+    <section class="card">
+
+        <div class="title">
+            <p>ACADEMIC SYSTEM</p>
+            <h1>Grade <span>Calculator</span></h1>
+            <small>Enter marks for five subjects</small>
+        </div>
+
+
+        <div class="subjects">
+
+            <div>
+                <label>Subject 1</label>
+                <input type="number" id="mark1" min="0" max="100"
+                       placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Subject 2</label>
+                <input type="number" id="mark2" min="0" max="100"
+                       placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Subject 3</label>
+                <input type="number" id="mark3" min="0" max="100"
+                       placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Subject 4</label>
+                <input type="number" id="mark4" min="0" max="100"
+                       placeholder="0 - 100">
+            </div>
+
+            <div>
+                <label>Subject 5</label>
+                <input type="number" id="mark5" min="0" max="100"
+                       placeholder="0 - 100">
+            </div>
+
+        </div>
+
+
+        <button onclick="calculateGrade()">
+            Calculate Result →
+        </button>
+
+
+        <div id="result" class="result">
+
+            <div>
+                <small>TOTAL</small>
+                <b id="total">-</b>
+            </div>
+
+            <div>
+                <small>AVERAGE</small>
+                <b id="average">-</b>
+            </div>
+
+            <div>
+                <small>GRADE</small>
+                <b id="grade">-</b>
+            </div>
+
+            <div>
+                <small>STATUS</small>
+                <b id="status">-</b>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    JavaScript Practical • Student Grade Calculator
+</footer>
+
+
+<script src="script4.js"></script>
+
+</body>
+</html>

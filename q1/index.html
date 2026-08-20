@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Fundamentals</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>&lt;/&gt; Web<span>Fundamentals</span></h2>
+  <nav>
+    <a href="#internet">Internet</a>
+    <a href="#network">Network</a>
+    <a href="#url">URL</a>
+    <a href="#domain">Domain</a>
+    <a href="#browser">Browser</a>
+    <a href="#script">Scripting</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p>WEB TECHNOLOGY GUIDE</p>
+  <h1>Understanding the <span>World Wide Web</span></h1>
+  <p class="sub">A simple guide to Internet, networks, URLs, domains,
+  browsers, servers and web scripting.</p>
+</section>
+
+<section id="internet">
+  <label>01 — INTERNET OVERVIEW</label>
+  <h2>What is the <span>Internet?</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Global Network of Networks</h3>
+      <p>The Internet is a worldwide system of interconnected
+      computer networks that allows devices to communicate
+      and exchange information using protocols such as TCP/IP.</p>
+    </div>
+    <div class="card diagram">
+      💻 <b>→</b> 📡 <b>→</b> ☁ <b>→</b> 🖥
+      <small>Computer → Router → Internet → Server</small>
+    </div>
+  </div>
+</section>
+
+<section id="network" class="dark">
+  <label>02 — NETWORK CONCEPTS</label>
+  <h2>Computer <span>Networks</span></h2>
+  <div class="cards">
+    <div class="card"><b>LAN</b><h3>Local Area Network</h3>
+      <p>Connects devices in a small area such as an office or college.</p></div>
+    <div class="card"><b>WAN</b><h3>Wide Area Network</h3>
+      <p>Connects devices across large geographical areas.</p></div>
+    <div class="card"><b>IP</b><h3>IP Address</h3>
+      <p>Identifies a device on a computer network.</p></div>
+    <div class="card"><b>DNS</b><h3>DNS</h3>
+      <p>Converts domain names into IP addresses.</p></div>
+  </div>
+</section>
+
+<section id="url">
+  <label>03 — URL</label>
+  <h2>URL and its <span>Structure</span></h2>
+  <p>A URL (Uniform Resource Locator) is the address of a resource
+  available on the Internet.</p>
+  <div class="url">https:// <strong>www.example.com</strong> /courses/web</div>
+  <div class="parts">
+    <div><b>Protocol</b><br>https://</div>
+    <div><b>Domain</b><br>example.com</div>
+    <div><b>Path</b><br>/courses/web</div>
+  </div>
+</section>
+
+<section id="domain" class="dark">
+  <label>04 — DOMAIN NAME</label>
+  <h2>What is a <span>Domain Name?</span></h2>
+  <div class="grid">
+    <div class="card">
+      <p>A domain name is a human-readable address used to access
+      a website instead of remembering its numerical IP address.</p>
+      <h3>Example: www.example.com</h3>
+    </div>
+    <div class="dns">
+      User → <b>DNS</b> → 142.250.72.14
+    </div>
+  </div>
+</section>
+
+<section id="browser">
+  <label>05 — BROWSER & SERVER</label>
+  <h2>Web Browsers and <span>Web Servers</span></h2>
+  <div class="browser">
+    <div class="card">
+      <b>CLIENT</b><h3>🌐 Web Browser</h3>
+      <p>Software used to access and display websites.</p>
+      <small>Chrome • Firefox • Edge • Safari</small>
+    </div>
+    <div class="request">HTTP REQUEST<br>→ → →<hr>← ← ←<br>HTTP RESPONSE</div>
+    <div class="card">
+      <b>SERVER</b><h3>🖥 Web Server</h3>
+      <p>Stores website files and responds to browser requests.</p>
+      <small>Apache • Nginx • IIS</small>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <label>06 — WORKING PRINCIPLE</label>
+  <h2>How a <span>Website Works</span></h2>
+  <div class="flow">
+    <b>1. URL</b> → <b>2. DNS</b> → <b>3. Request</b> →
+    <b>4. Server</b> → <b>5. Webpage</b>
+  </div>
+  <p>When a user enters a URL, DNS finds the server, the browser
+  sends a request, and the server returns the required files.</p>
+</section>
+
+<section id="script">
+  <label>07 — SCRIPTING</label>
+  <h2>Client-side vs <span>Server-side</span></h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Client-side</h3>
+      <p>Runs inside the user's browser.</p>
+      <b>JavaScript</b>
+      <p>Used for interface, validation and interaction.</p>
+    </div>
+    <div class="card">
+      <h3>Server-side</h3>
+      <p>Runs on the web server.</p>
+      <b>Java • Python • PHP • Node.js</b>
+      <p>Used for databases, authentication and business logic.</p>
+    </div>
+  </div>
+
+  <table>
+    <tr><th>Feature</th><th>Client-side</th><th>Server-side</th></tr>
+    <tr><td>Runs</td><td>Browser</td><td>Server</td></tr>
+    <tr><td>Purpose</td><td>User Interface</td><td>Business Logic</td></tr>
+    <tr><td>Example</td><td>JavaScript</td><td>Java, Python, PHP</td></tr>
+  </table>
+</section>
+
+<footer>&lt;/&gt; WebFundamentals • Educational Web Technology Guide</footer>
+
+</body>
+</html>

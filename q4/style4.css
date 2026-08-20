@@ -1,0 +1,259 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at top, #12363b, #070707 45%);
+
+    color: #eee;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span,
+.title span {
+    color: #00e5ff;
+}
+
+header p {
+    color: #666;
+    font-size: 12px;
+}
+
+
+/* =========================
+   MAIN CARD
+========================= */
+
+main {
+    min-height: calc(100vh - 130px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+
+    padding: 40px;
+
+    background: #0d0d0d;
+
+    border: 1px solid #292929;
+    border-radius: 18px;
+
+    box-shadow: 0 25px 70px #000;
+}
+
+.title {
+    margin-bottom: 35px;
+}
+
+.title p {
+    color: #00e5ff;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.title h1 {
+    margin: 10px 0;
+
+    font-size: 42px;
+}
+
+.title small {
+    color: #777;
+}
+
+
+/* =========================
+   SUBJECTS
+========================= */
+
+.subjects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+.subjects div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+label {
+    color: #999;
+    font-size: 12px;
+}
+
+input {
+    width: 100%;
+
+    padding: 13px;
+
+    background: #080808;
+    color: #fff;
+
+    border: 1px solid #292929;
+    border-radius: 7px;
+
+    outline: none;
+}
+
+input:focus {
+    border-color: #00e5ff;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #00e5ff;
+    color: #000;
+
+    border: none;
+    border-radius: 7px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px #00e5ff33;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+.result {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+.result div {
+    padding: 20px 10px;
+
+    text-align: center;
+
+    background: #111;
+
+    border: 1px solid #222;
+    border-radius: 10px;
+}
+
+.result small {
+    display: block;
+
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.result b {
+    display: block;
+
+    margin-top: 7px;
+
+    color: #00e5ff;
+    font-size: 20px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 20px;
+
+    text-align: center;
+
+    color: #555;
+
+    font-size: 11px;
+
+    border-top: 1px solid #222;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .title h1 {
+        font-size: 34px;
+    }
+
+    .subjects {
+        grid-template-columns: 1fr;
+    }
+
+    .result {
+        grid-template-columns: 1fr 1fr;
+    }
+}
